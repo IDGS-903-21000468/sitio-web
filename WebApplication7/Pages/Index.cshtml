@@ -1,0 +1,117 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Página de Inicio";
+}
+
+<div class="text-center">
+    <h1 class="display-4 text-orange">BIENVENIDO AL MUNDO KTM</h1>
+    <p class="lead">Listos para competir, listos para rodar. Descubre la potencia, el control y la adrenalina que solo una KTM puede ofrecer. Somos sinónimo de alto rendimiento, tecnología de punta y el espíritu de la competición.</p>
+    <hr class="ktm-divider">
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4 mb-4">
+        <div class="card bg-ktm-dark-card border-orange">
+
+            <div class="card-body">
+                <h2 class="card-title text-orange">KTM 390 DUKE</h2>
+                <p class="card-text text-white-50">La "Corner Rocket" es la moto naked de media cilindrada perfecta para dominar la ciudad. Ligera, ágil y con una electrónica sofisticada. </p>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item bg-ktm-dark-list text-white">
+                        <strong>Motor:</strong> Monocilíndrico 4 tiempos
+                    </li>
+                    <li class="list-group-item bg-ktm-dark-list text-white">
+                        <strong>Cilindrada:</strong> 399 cc
+                    </li>
+                    <li class="list-group-item bg-ktm-dark-list text-white">
+                        <strong>Potencia:</strong> 44 hp
+                    </li>
+                    <li class="list-group-item bg-ktm-dark-list text-white">
+                        <strong>Peso:</strong> 165 kg
+                    </li>
+                </ul>
+                <img src="~/images/ktm390.jpg" />
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card bg-ktm-dark-card border-orange">
+
+            <div class="card-body">
+                <h2 class="card-title text-orange">KTM 1290 Super Adventure R</h2>
+                <p class="card-text text-white-50">Explora lo inexplorado con esta bestia de la aventura. Diseñada para conquistar los terrenos más duros con su tecnología y potencia insuperables. </p>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item bg-ktm-dark-list text-white">
+                        <strong>Motor:</strong> Bicilíndrico en V
+                    </li>
+                    <li class="list-group-item bg-ktm-dark-list text-white">
+                        <strong>Cilindrada:</strong> 1301 cc
+                    </li>
+                    <li class="list-group-item bg-ktm-dark-list text-white">
+                        <strong>Potencia:</strong> 160 hp
+                    </li>
+                    <li class="list-group-item bg-ktm-dark-list text-white">
+                        <strong>Suspensión:</strong> WP XPLOR
+                    </li>
+                </ul>
+                <img src="~/images/ktm1290.jpg" />
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card bg-ktm-dark-card border-orange">
+
+            <div class="card-body">
+                <h2 class="card-title text-orange">KTM RC 390</h2>
+                <p class="card-text text-white-50">La "Everyday Racer" lleva la experiencia de las pistas a la calle. Aerodinámica de competición y un chasis ultraligero que te harán sentir como un verdadero piloto. </p>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item bg-ktm-dark-list text-white">
+                        <strong>Motor:</strong> Monocilíndrico 4 tiempos
+                    </li>
+                    <li class="list-group-item bg-ktm-dark-list text-white">
+                        <strong>Cilindrada:</strong> 373 cc
+                    </li>
+                    <li class="list-group-item bg-ktm-dark-list text-white">
+                        <strong>Potencia:</strong> 44 hp
+                    </li>
+                    <li class="list-group-item bg-ktm-dark-list text-white">
+                        <strong>Peso:</strong> 142 kg
+                    </li>
+                </ul>
+                <img src="~/images/ktmrc390.jpg" />
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .text-orange {
+        color: var(--ktm-orange) !important;
+    }
+
+    .ktm-divider {
+        border-top: 2px solid var(--ktm-orange);
+        opacity: 1;
+    }
+
+    .bg-ktm-dark-card {
+        background-color: var(--ktm-gray);
+        color: white;
+    }
+
+    .border-orange {
+        border: 2px solid var(--ktm-orange) !important;
+    }
+
+    .list-group-item {
+        background-color: transparent !important;
+        border-color: #555 !important;
+    }
+
+    .bg-ktm-dark-list {
+        background-color: rgba(0, 0, 0, 0.2) !important;
+    }
+</style>
